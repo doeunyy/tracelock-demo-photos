@@ -12,7 +12,7 @@ def edit(values, amount):
 def caption(values):
     """Text under the photo in the gallery."""
     row = load_row(values)
-    return f"range {(row.min(), row.max())}"
+    return f"range {(int(row.min()), int(row.max()))}"
 
 
 def exposure(values, gain):
